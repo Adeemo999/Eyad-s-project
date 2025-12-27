@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: blue;
+    text-align: center;
+    text-align: 20px;
+    padding: 30px;
+
+}
+header p{
+    text-align:end;
+    font-size: larger;
+}
+.btn{
+    background: linear-gradient(blue,red);
+    margin-top: 10px;
+    margin-left: 10px;
+    border: none;
+    width: 95px;
+height: 40px;
+border-radius: 12px;
+cursor:grab;
+transition: all 1s;
+}
+.btn:hover{
+    background: linear-gradient(yellow,black);
+    color: white;
+    border: 2px solid red;
+    transform: scale(1.2);
+}
+.btn:active{
+    background: linear-gradient(green,teal);
+    color: red;
+    transform: scale(0.5);
+    cursor:grabbing;
+}
+.zz{
+    width: 200px;
+    height: 200px;
+    display: none;
+}
